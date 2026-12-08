@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Empire of Nations",
+    "slug": "empire-of-nations",
+    "version": "3.0.0",
+    "orientation": "portrait",
+    "icon": "./icon.png",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.smketbi.empireofnations"
+    },
+    "ios": {
+      "bundleIdentifier": "com.smketbi.empireofnations",
+      "supportsTablet": true
+    }
+  }
+}
