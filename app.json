@@ -1,7 +1,9 @@
+
 {
   "expo": {
     "name": "Empire of Nations",
-    "slug": "empire-of-nations",
+    "slug": "empire-of-nations-doq8lkasb-vpxkzum90zj",
+    "owner": "smketbi",
     "version": "3.0.0",
     "orientation": "portrait",
     "icon": "./icon.png",
@@ -12,6 +14,11 @@
     "ios": {
       "bundleIdentifier": "com.smketbi.empireofnations",
       "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "55f7f112-371c-4457-866f-ecf097f2268f"
+      }
     }
   }
 }
